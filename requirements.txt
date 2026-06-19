@@ -1,0 +1,7 @@
+# 安装 torch / torchvision 建议使用 CPU 版索引：
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cpu
+torch>=2.0
+torchvision>=0.15
+numpy>=1.21
+matplotlib>=3.4
+Pillow>=9.0
